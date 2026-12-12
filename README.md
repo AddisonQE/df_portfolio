@@ -1,10 +1,9 @@
-## Welcome
+## Data Science & Analytics Portfolio
 
-This is my data science portfolio.
+Welcome to my project portfolio! This is where I share coursework, independent research, and data science projects built with R.
 
-## Education
-**Bachelor's of Science in Data Science and Analytics and Computer Science**, anticipated December 2028
+## Featured Projects
 
-Simmons University 
+**1. Here**
 
 [Project 1](https://AddisonQE.github.io/df_portfolio/Projects/Project1.html)
