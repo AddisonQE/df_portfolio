@@ -1,10 +1,7 @@
-## Data Science & Analytics Portfolio
-
-Welcome to my project portfolio! This is where I share coursework, independent research, and data science projects built with R.
 
 ## Featured Projects
 
-## Cleaning & Exploring Data
+### Cleaning & Exploring Data
 
 [Cleaning and Exploring Data from the 2024 Men’s VNL Scoring Statistics](https://AddisonQE.github.io/df_portfolio/Projects/Project1.html)
 
